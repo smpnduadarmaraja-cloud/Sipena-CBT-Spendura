@@ -1,0 +1,15 @@
+{
+  "users": {},
+  "students": {},
+  "exams": {},
+  "sessions": {},
+  "idempotencyIndex": {},
+  "answerHistory": [],
+  "syncEvents": [],
+  "backups": [],
+  "updatedAt": "2026-12-09T07:09:12.065Z",
+  "adminPasscodeHash": {
+    "hash": "d18bc26438d2f84be682e787908622188bab46ace9c3e110de6655a3b21b8846d4efea8a02a7610edb130b7a0320f3c2231c103199e79ab99a5bfb644c82bbd6",
+    "salt": "e659b0cd4206a3c75a5f55cf8293b754"
+  }
+}

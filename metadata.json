@@ -1,0 +1,6 @@
+{
+  "name": "SIPENA CBT — SMP Negeri 2 Darmaraja",
+  "description": "Sistem Terintegrasi Penyusun Soal Berbantuan AI dan Computer Based Test (CBT) SMP Negeri 2 Darmaraja, Sumedang, Jawa Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
